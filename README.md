@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Proyecto SQL Ferretería
 
 Este proyecto corresponde al Módulo de SQL en el Bootcamp de Análisis de Datos, donde se desarrolla un sistema de gestión de ventas para una **ferretería**.  
@@ -28,3 +29,7 @@ Se implementa en **SQLiteStudio** y cumple con los requerimientos de creación, 
 - Documentación y portafolio en GitHub.
 
 ---
+=======
+# proyecto-sql-ferreteria
+Simulación de sistema de gestión de ventas utilizando SQL bbdd - Proyecto académico bootcamp
+>>>>>>> 4179ac7ffdc4960e57ac430fba12f3a71c68ac88
